@@ -349,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/emmanualll/dsa-practice/tree/master/0169-majority-element) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/emmanualll/dsa-practice/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->

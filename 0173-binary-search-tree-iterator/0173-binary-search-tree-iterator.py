@@ -24,7 +24,11 @@ class BSTIterator:
         return self.stack != []
 
 
-# Your BSTIterator object will be instantiated and called as such:
-# obj = BSTIterator(root)
-# param_1 = obj.next()
-# param_2 = obj.hasNext()
+# BST Iterator – Iterative Inorder Traversal:
+# Inorder traversal of a BST gives values in sorted (ascending) order.
+# Initially, push all left nodes from the root onto the stack.
+# next(): Pop the top node (smallest remaining value) and return it.
+# If the popped node has a right child, push that child and all its left descendants.
+# hasNext(): Check whether the stack is non-empty.
+# The stack stores nodes yet to be processed.
+# Time: O(1) average per next() | Space: O(h), h = tree height.

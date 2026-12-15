@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/emmanualll/dsa-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/emmanualll/dsa-practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/emmanualll/dsa-practice/tree/master/0169-majority-element) |
+| [0208-implement-trie-prefix-tree](https://github.com/emmanualll/dsa-practice/tree/master/0208-implement-trie-prefix-tree) |
 | [0645-set-mismatch](https://github.com/emmanualll/dsa-practice/tree/master/0645-set-mismatch) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/emmanualll/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/emmanualll/dsa-practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/emmanualll/dsa-practice/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/emmanualll/dsa-practice/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/emmanualll/dsa-practice/tree/master/0165-compare-version-numbers) |
+| [0208-implement-trie-prefix-tree](https://github.com/emmanualll/dsa-practice/tree/master/0208-implement-trie-prefix-tree) |
 | [0686-repeated-string-match](https://github.com/emmanualll/dsa-practice/tree/master/0686-repeated-string-match) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/emmanualll/dsa-practice/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 ## Sliding Window
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/emmanualll/dsa-practice/tree/master/0014-longest-common-prefix) |
+| [0208-implement-trie-prefix-tree](https://github.com/emmanualll/dsa-practice/tree/master/0208-implement-trie-prefix-tree) |
 ## Linked List
 |  |
 | ------- |
@@ -358,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/emmanualll/dsa-practice/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/emmanualll/dsa-practice/tree/master/0173-binary-search-tree-iterator) |
+| [0208-implement-trie-prefix-tree](https://github.com/emmanualll/dsa-practice/tree/master/0208-implement-trie-prefix-tree) |
 ## Counting
 |  |
 | ------- |

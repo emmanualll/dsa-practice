@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/emmanualll/dsa-practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/emmanualll/dsa-practice/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/emmanualll/dsa-practice/tree/master/0208-implement-trie-prefix-tree) |
+| [0229-majority-element-ii](https://github.com/emmanualll/dsa-practice/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/emmanualll/dsa-practice/tree/master/0645-set-mismatch) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/emmanualll/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/emmanualll/dsa-practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/emmanualll/dsa-practice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/emmanualll/dsa-practice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/emmanualll/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/emmanualll/dsa-practice/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/emmanualll/dsa-practice/tree/master/0645-set-mismatch) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/emmanualll/dsa-practice/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/emmanualll/dsa-practice/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/emmanualll/dsa-practice/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/emmanualll/dsa-practice/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/emmanualll/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/emmanualll/dsa-practice/tree/master/0229-majority-element-ii) |
 | [0645-set-mismatch](https://github.com/emmanualll/dsa-practice/tree/master/0645-set-mismatch) |
 | [0733-flood-fill](https://github.com/emmanualll/dsa-practice/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/emmanualll/dsa-practice/tree/master/0994-rotting-oranges) |
@@ -377,10 +380,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/emmanualll/dsa-practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/emmanualll/dsa-practice/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/emmanualll/dsa-practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/emmanualll/dsa-practice/tree/master/0229-majority-element-ii) |
 ## Database
 |  |
 | ------- |

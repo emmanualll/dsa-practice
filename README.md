@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/emmanualll/dsa-practice/tree/master/0165-compare-version-numbers) |
 | [0208-implement-trie-prefix-tree](https://github.com/emmanualll/dsa-practice/tree/master/0208-implement-trie-prefix-tree) |
 | [0686-repeated-string-match](https://github.com/emmanualll/dsa-practice/tree/master/0686-repeated-string-match) |
+| [1143-longest-common-subsequence](https://github.com/emmanualll/dsa-practice/tree/master/1143-longest-common-subsequence) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/emmanualll/dsa-practice/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 ## Sliding Window
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/emmanualll/dsa-practice/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/emmanualll/dsa-practice/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/emmanualll/dsa-practice/tree/master/0152-maximum-product-subarray) |
+| [1143-longest-common-subsequence](https://github.com/emmanualll/dsa-practice/tree/master/1143-longest-common-subsequence) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/emmanualll/dsa-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Tree
 |  |
@@ -424,4 +426,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/emmanualll/dsa-practice/tree/master/0225-implement-stack-using-queues) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/emmanualll/dsa-practice/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->

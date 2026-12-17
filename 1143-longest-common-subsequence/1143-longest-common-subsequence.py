@@ -14,3 +14,20 @@ class Solution:
                     dp[i][j] = max(dp[i + 1][j], dp[i][j + 1])
 
         return dp[0][0]
+
+# Longest Common Subsequence (LCS) – Dynamic Programming:
+# dp[i][j] = LCS length of text1[i:] and text2[j:].
+# Create a (m+1) x (n+1) DP table initialized with 0.
+# Extra row and column represent empty strings (LCS = 0).
+# Iterate backwards because current cells depend on right and bottom cells.
+#
+# If characters match:
+#   dp[i][j] = 1 + dp[i+1][j+1]
+#   Add 1 and move diagonally (both characters are used).
+#
+# If characters don't match:
+#   dp[i][j] = max(dp[i+1][j], dp[i][j+1])
+#   Try skipping a character from either string and take the maximum.
+#
+# Return dp[0][0], which contains the final LCS length.
+# Time: O(m*n) | Space: O(m*n).

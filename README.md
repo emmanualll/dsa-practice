@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/emmanualll/dsa-practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/emmanualll/dsa-practice/tree/master/0165-compare-version-numbers) |
 | [0234-palindrome-linked-list](https://github.com/emmanualll/dsa-practice/tree/master/0234-palindrome-linked-list) |
+| [0287-find-the-duplicate-number](https://github.com/emmanualll/dsa-practice/tree/master/0287-find-the-duplicate-number) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/emmanualll/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Dynamic Programming
 |  |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/emmanualll/dsa-practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/emmanualll/dsa-practice/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/emmanualll/dsa-practice/tree/master/0239-sliding-window-maximum) |
+| [0287-find-the-duplicate-number](https://github.com/emmanualll/dsa-practice/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/emmanualll/dsa-practice/tree/master/0645-set-mismatch) |
 | [0733-flood-fill](https://github.com/emmanualll/dsa-practice/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/emmanualll/dsa-practice/tree/master/0994-rotting-oranges) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/emmanualll/dsa-practice/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/emmanualll/dsa-practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/emmanualll/dsa-practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0287-find-the-duplicate-number](https://github.com/emmanualll/dsa-practice/tree/master/0287-find-the-duplicate-number) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/emmanualll/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/emmanualll/dsa-practice/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/emmanualll/dsa-practice/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -373,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/emmanualll/dsa-practice/tree/master/0090-subsets-ii) |
+| [0287-find-the-duplicate-number](https://github.com/emmanualll/dsa-practice/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/emmanualll/dsa-practice/tree/master/0645-set-mismatch) |
 ## Greedy
 |  |
@@ -398,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/emmanualll/dsa-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/emmanualll/dsa-practice/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/emmanualll/dsa-practice/tree/master/0287-find-the-duplicate-number) |
 ## Design
 |  |
 | ------- |
@@ -490,4 +495,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/emmanualll/dsa-practice/tree/master/0703-kth-largest-element-in-a-stream) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/emmanualll/dsa-practice/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->

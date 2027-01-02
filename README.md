@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/emmanualll/dsa-practice/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/emmanualll/dsa-practice/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/emmanualll/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/emmanualll/dsa-practice/tree/master/0322-coin-change) |
 | [1143-longest-common-subsequence](https://github.com/emmanualll/dsa-practice/tree/master/1143-longest-common-subsequence) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/emmanualll/dsa-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Tree
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/emmanualll/dsa-practice/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/emmanualll/dsa-practice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/emmanualll/dsa-practice/tree/master/0207-course-schedule) |
+| [0322-coin-change](https://github.com/emmanualll/dsa-practice/tree/master/0322-coin-change) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/emmanualll/dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/emmanualll/dsa-practice/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/emmanualll/dsa-practice/tree/master/0733-flood-fill) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/emmanualll/dsa-practice/tree/master/0239-sliding-window-maximum) |
 | [0287-find-the-duplicate-number](https://github.com/emmanualll/dsa-practice/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/emmanualll/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/emmanualll/dsa-practice/tree/master/0322-coin-change) |
 | [0645-set-mismatch](https://github.com/emmanualll/dsa-practice/tree/master/0645-set-mismatch) |
 | [0733-flood-fill](https://github.com/emmanualll/dsa-practice/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/emmanualll/dsa-practice/tree/master/0994-rotting-oranges) |
@@ -522,4 +525,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/emmanualll/dsa-practice/tree/master/0300-longest-increasing-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/emmanualll/dsa-practice/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/emmanualll/dsa-practice/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
